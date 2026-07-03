@@ -1,0 +1,28 @@
+# Keil / MDK-ARM build outputs
+MDK-ARM/i2c_Oled/
+MDK-ARM/*.bak
+MDK-ARM/DebugConfig/
+MDK-ARM/RTE/
+
+# Keil user-specific debugger options
+MDK-ARM/i2c_Oled.uvoptx
+MDK-ARM/i2c_Oled.uvguix.*
+
+# Keil build artifacts
+*.o
+*.crf
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.htm
+*.lnp
+*.sct
+*.dep
+*.lst
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.swp
